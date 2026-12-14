@@ -1,189 +1,189 @@
 {
-  "fetchedAt": "2026-12-07T09:12:54.032Z",
+  "fetchedAt": "2026-12-14T15:02:26.372Z",
   "repos": {
     "anthropics/skills": {
-      "stars": 205297,
+      "stars": 207959,
       "pushedAt": "2026-12-04T17:29:03Z"
     },
     "michalparkola/tapestry-skills-for-claude-code": {
-      "stars": 587,
+      "stars": 590,
       "pushedAt": "2026-03-11T22:36:51Z"
     },
     "obra/superpowers": {
-      "stars": 334129,
-      "pushedAt": "2026-11-28T05:13:56Z"
+      "stars": 337678,
+      "pushedAt": "2026-12-12T00:33:23Z"
     },
     "lackeyjb/playwright-skill": {
-      "stars": 3347,
+      "stars": 3366,
       "pushedAt": "2026-12-01T07:51:29Z"
     },
     "expo/skills": {
-      "stars": 4331,
-      "pushedAt": "2026-12-04T23:50:20Z"
+      "stars": 4408,
+      "pushedAt": "2026-12-12T00:29:13Z"
     },
     "conorluddy/ios-simulator-skill": {
-      "stars": 1353,
+      "stars": 1361,
       "pushedAt": "2026-11-08T15:21:32Z"
     },
     "zxkane/aws-skills": {
-      "stars": 380,
+      "stars": 381,
       "pushedAt": "2026-06-15T14:37:32Z"
     },
     "zarazhangrui/frontend-slides": {
-      "stars": 33975,
+      "stars": 34478,
       "pushedAt": "2026-06-23T20:08:19Z"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "stars": 160110,
-      "pushedAt": "2026-12-07T04:04:47Z"
+      "stars": 163628,
+      "pushedAt": "2026-12-13T13:04:24Z"
     },
     "alonw0/web-asset-generator": {
-      "stars": 547,
+      "stars": 553,
       "pushedAt": "2026-01-28T09:11:01Z"
     },
     "chrisvoncsefalvay/claude-d3js-skill": {
-      "stars": 260,
+      "stars": 263,
       "pushedAt": "2025-10-18T02:29:55Z"
     },
     "coffeefuelbump/csv-data-summarizer-claude-skill": {
-      "stars": 490,
+      "stars": 493,
       "pushedAt": "2025-10-16T20:20:06Z"
     },
     "K-Dense-AI/scientific-agent-skills": {
-      "stars": 59798,
-      "pushedAt": "2026-11-30T09:18:39Z"
+      "stars": 60536,
+      "pushedAt": "2026-12-14T09:21:10Z"
     },
     "trailofbits/skills": {
-      "stars": 8689,
-      "pushedAt": "2026-12-02T16:36:49Z"
+      "stars": 8817,
+      "pushedAt": "2026-12-10T13:01:06Z"
     },
     "morluto/rea": {
-      "stars": 491868,
-      "pushedAt": "2026-12-07T09:10:47Z"
+      "stars": 499159,
+      "pushedAt": "2026-12-14T14:57:21Z"
     },
     "yusufkaraaslan/Skill_Seekers": {
-      "stars": 15425,
-      "pushedAt": "2026-12-06T08:35:14Z"
+      "stars": 15506,
+      "pushedAt": "2026-12-07T16:05:33Z"
     },
     "smerchek/claude-epub-skill": {
-      "stars": 174,
+      "stars": 177,
       "pushedAt": "2025-10-18T00:40:32Z"
     },
     "mattpocock/skills": {
-      "stars": 341563,
-      "pushedAt": "2026-12-07T09:04:50Z"
+      "stars": 346938,
+      "pushedAt": "2026-12-14T09:15:09Z"
     },
     "addyosmani/agent-skills": {
-      "stars": 123162,
+      "stars": 124704,
       "pushedAt": "2026-12-03T05:46:19Z"
     },
     "wshobson/agents": {
-      "stars": 43304,
-      "pushedAt": "2026-12-07T01:07:22Z"
+      "stars": 43576,
+      "pushedAt": "2026-12-14T01:07:13Z"
     },
     "JuliusBrussee/caveman": {
-      "stars": 125322,
-      "pushedAt": "2026-12-07T01:26:02Z"
+      "stars": 126697,
+      "pushedAt": "2026-12-08T21:35:11Z"
     },
     "Jeffallan/claude-skills": {
-      "stars": 12623,
-      "pushedAt": "2026-12-07T08:12:38Z"
+      "stars": 12699,
+      "pushedAt": "2026-12-11T21:31:49Z"
     },
     "pbakaus/impeccable": {
-      "stars": 123218,
-      "pushedAt": "2026-12-07T08:54:39Z"
+      "stars": 126417,
+      "pushedAt": "2026-12-14T14:48:06Z"
     },
     "Leonxlnx/taste-skill": {
-      "stars": 126547,
-      "pushedAt": "2026-12-04T13:41:16Z"
+      "stars": 129198,
+      "pushedAt": "2026-12-14T13:49:42Z"
     },
     "emilkowalski/skills": {
-      "stars": 63367,
-      "pushedAt": "2026-12-02T15:34:18Z"
+      "stars": 65295,
+      "pushedAt": "2026-12-13T12:40:03Z"
     },
     "tt-a1i/archify": {
-      "stars": 104770,
-      "pushedAt": "2026-12-07T05:21:32Z"
+      "stars": 110088,
+      "pushedAt": "2026-12-14T13:57:55Z"
     },
     "cathrynlavery/diagram-design": {
-      "stars": 80089,
-      "pushedAt": "2026-12-06T17:35:54Z"
+      "stars": 82060,
+      "pushedAt": "2026-12-14T10:47:14Z"
     },
     "thedotmack/claude-mem": {
-      "stars": 122072,
-      "pushedAt": "2026-12-07T08:46:19Z"
+      "stars": 122881,
+      "pushedAt": "2026-12-14T15:00:39Z"
     },
     "OthmanAdi/planning-with-files": {
-      "stars": 28411,
-      "pushedAt": "2026-12-06T21:25:44Z"
+      "stars": 28571,
+      "pushedAt": "2026-12-13T10:26:35Z"
     },
     "mex-memory/mex": {
-      "stars": 1798,
-      "pushedAt": "2026-12-07T06:59:16Z"
+      "stars": 1811,
+      "pushedAt": "2026-12-14T08:30:10Z"
     },
     "virgiliojr94/book-to-skill": {
-      "stars": 39867,
-      "pushedAt": "2026-12-06T21:21:54Z"
+      "stars": 40331,
+      "pushedAt": "2026-12-13T21:21:54Z"
     },
     "nidhinjs/prompt-master": {
-      "stars": 16674,
-      "pushedAt": "2026-10-22T13:26:18Z"
+      "stars": 16892,
+      "pushedAt": "2026-12-11T06:36:37Z"
     },
     "rebelytics/one-skill-to-rule-them-all": {
-      "stars": 4126,
+      "stars": 4186,
       "pushedAt": "2026-12-04T17:32:43Z"
     },
     "NVIDIA/SkillSpector": {
-      "stars": 29040,
-      "pushedAt": "2026-12-04T10:21:36Z"
+      "stars": 29684,
+      "pushedAt": "2026-12-14T15:00:57Z"
     },
     "elementalsouls/Claude-BugHunter": {
-      "stars": 36073,
-      "pushedAt": "2026-12-07T04:31:43Z"
+      "stars": 38308,
+      "pushedAt": "2026-12-14T04:36:07Z"
     },
     "ljagiello/ctf-skills": {
-      "stars": 3846,
+      "stars": 3880,
       "pushedAt": "2026-12-05T20:23:35Z"
     },
     "Orchestra-Research/AI-Research-SKILLs": {
-      "stars": 15068,
+      "stars": 15228,
       "pushedAt": "2026-10-11T02:56:34Z"
     },
     "Weizhena/Deep-Research-skills": {
-      "stars": 2668,
+      "stars": 2711,
       "pushedAt": "2026-08-23T03:25:28Z"
     },
     "ScrapeCreators/social-media-research-skills": {
-      "stars": 8967,
-      "pushedAt": "2026-08-26T17:26:01Z"
+      "stars": 9468,
+      "pushedAt": "2026-12-11T22:12:35Z"
     },
     "googleworkspace/cli": {
-      "stars": 32654,
-      "pushedAt": "2026-12-05T15:05:50Z"
+      "stars": 32768,
+      "pushedAt": "2026-12-11T01:12:50Z"
     },
     "obsidianmd/obsidian-skills": {
-      "stars": 56932,
+      "stars": 58777,
       "pushedAt": "2026-11-26T17:50:16Z"
     },
     "microsoft/power-platform-skills": {
-      "stars": 1215,
-      "pushedAt": "2026-12-07T06:59:17Z"
+      "stars": 1231,
+      "pushedAt": "2026-12-14T14:57:56Z"
     },
     "blader/humanizer": {
-      "stars": 77840,
-      "pushedAt": "2026-11-19T18:53:14Z"
+      "stars": 80598,
+      "pushedAt": "2026-12-13T07:49:04Z"
     },
     "coreyhaines31/marketingskills": {
-      "stars": 64860,
-      "pushedAt": "2026-12-06T21:58:19Z"
+      "stars": 66262,
+      "pushedAt": "2026-12-11T18:26:58Z"
     },
     "phuryn/pm-skills": {
-      "stars": 28577,
+      "stars": 28756,
       "pushedAt": "2026-11-08T23:10:04Z"
     },
     "sergebulaev/linkedin-skills": {
-      "stars": 6459,
-      "pushedAt": "2026-12-04T17:18:17Z"
+      "stars": 6595,
+      "pushedAt": "2026-12-08T11:04:59Z"
     }
   }
 }
